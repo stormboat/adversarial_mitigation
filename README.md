@@ -7,8 +7,6 @@
 # Adversarial Machine Learning Mitigation
 ### 
 
-## Author: 
-- Fridtjof Storm Flaate | fridtjsf@stud.ntnu.no
 
 ## Table of Contents
 
